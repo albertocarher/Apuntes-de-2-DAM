@@ -7,12 +7,12 @@ public final class TareaMapperServicio {
     private TareaMapperServicio() {}
 
     public static Tarea toDomain(TareaRequest request) {
-        // TODO: Convertir al tipo de destino.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        // El ID del cuerpo se ignora en el alta.
+        return new Tarea(null, request.titulo());
     }
 
     public static Tarea toDomain(long id, TareaRequest request) {
-        // TODO: Convertir al tipo de destino.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        // Manda el ID de la URL, no el del cuerpo.
+        return new Tarea(id, request.titulo());
     }
 }

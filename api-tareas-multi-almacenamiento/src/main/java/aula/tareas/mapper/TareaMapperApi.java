@@ -7,7 +7,6 @@ public final class TareaMapperApi {
     private TareaMapperApi() {}
 
     public static TareaResponse toResponse(Tarea tarea) {
-        // TODO: Convertir al tipo de destino.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return new TareaResponse(tarea.identificador(), tarea.nombre());
     }
 }

@@ -1,5 +1,6 @@
 package aula.tareas.repository;
 
+import aula.tareas.mapper.TareaMapperOrm;
 import aula.tareas.modelo.Tarea;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Repository;
@@ -18,31 +19,38 @@ public class TareaRepositoryOrm implements ITareaRepository {
 
     @Override
     public List<Tarea> findAll() {
-        // TODO: Recuperar las tareas de este almacenamiento.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return jpa.findAll().stream()
+                .map(TareaMapperOrm::toDomain)
+                .toList();
     }
 
     @Override
     public Optional<Tarea> findById(long id) {
-        // TODO: Buscar una tarea por identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return jpa.findById(id)
+                .map(TareaMapperOrm::toDomain);
     }
 
     @Override
     public Tarea create(Tarea tarea) {
-        // TODO: Guardar la tarea nueva y devolverla con su identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        var guardada = jpa.save(TareaMapperOrm.toEntity(tarea));
+        return TareaMapperOrm.toDomain(guardada);
     }
 
     @Override
     public Optional<Tarea> update(Tarea tarea) {
-        // TODO: Actualizar una tarea existente.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        if (!jpa.existsById(tarea.identificador())) {
+            return Optional.empty();
+        }
+        var guardada = jpa.save(TareaMapperOrm.toEntity(tarea));
+        return Optional.of(TareaMapperOrm.toDomain(guardada));
     }
 
     @Override
     public boolean delete(long id) {
-        // TODO: Eliminar la tarea y comunicar si existía.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        if (!jpa.existsById(id)) {
+            return false;
+        }
+        jpa.deleteById(id);
+        return true;
     }
 }
