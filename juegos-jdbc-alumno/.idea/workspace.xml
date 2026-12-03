@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b59bb3d4-096d-4efe-99df-e8c245e84968" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/juegos-inicial.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/juegos.sqlite3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/JuegosApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/JuegoJdbcController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/api/JuegoRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/api/JuegoResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/controller/api/ResumenCategoriaResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoApiMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoDominioMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoEntityMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/JuegoRowMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/mapper/ResumenCategoriaRowMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/model/DatosJuego.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/model/Juego.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/model/NuevoJuego.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/model/ResumenCategoria.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/repository/JuegoJdbcRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/repository/JuegoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/repository/entity/JuegoEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/service/IJuegoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ies/puesto/juegos/service/JuegoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/ies/puesto/juegos/.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/JuegosApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/JuegoJdbcController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/JuegoRequest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/JuegoResponse.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/controller/api/ResumenCategoriaResponse.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoApiMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoDominioMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoEntityMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/JuegoRowMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/mapper/ResumenCategoriaRowMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/DatosJuego.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/Juego.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/NuevoJuego.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/model/ResumenCategoria.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/JuegoJdbcRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/JuegoRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/repository/entity/JuegoEntity.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/service/IJuegoService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/ies/puesto/juegos/service/JuegoService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Mw1w0F8WjP4A4juWpBFNwuV3xn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/Alberto/Apuntes-de-2-DAM/juegos-jdbc-Alberto",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="GroovyScriptRunConfiguration" factoryName="Groovy">
+      <setting name="path" value="" />
+      <setting name="vmparams" value="" />
+      <setting name="params" value="" />
+      <setting name="workDir" value="file://$PROJECT_DIR$" />
+      <setting name="debug" value="false" />
+      <setting name="addClasspath" value="true" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="juegos-jdbc-alumno" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="juegos-jdbc-alumno" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="JuegosApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="juegos" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="ies.puesto.juegos.JuegosApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b59bb3d4-096d-4efe-99df-e8c245e84968" name="Changes" comment="" />
+      <created>1796247051482</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796247051482</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
