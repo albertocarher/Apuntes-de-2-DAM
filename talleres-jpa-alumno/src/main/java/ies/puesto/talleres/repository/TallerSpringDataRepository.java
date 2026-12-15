@@ -3,26 +3,43 @@ package ies.puesto.talleres.repository;
 import ies.puesto.talleres.entity.TallerEntity;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Modifying;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
 
 import java.util.List;
 
 public interface TallerSpringDataRepository extends JpaRepository<TallerEntity, Long> {
 
-    // Sustituye estos métodos default por declaraciones con @Query y parámetros enlazados.
-    default List<TallerEntity> buscarPorNombreLiteral(String texto) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
-    }
+    @Query("""
+            SELECT t FROM TallerEntity t
+            WHERE locate(:texto, t.nombre) > 0
+            ORDER BY t.id ASC
+            """)
+    List<TallerEntity> buscarPorNombreLiteral(@Param("texto") String texto);
 
-    default List<TallerEntity> buscarPorCategoriaYDuracion(String categoria, int maxMinutos) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
-    }
+    @Query("""
+            SELECT t FROM TallerEntity t
+            WHERE t.categoria = :categoria AND t.duracionMinutos <= :maxMinutos
+            ORDER BY t.duracionMinutos ASC, t.id ASC
+            """)
+    List<TallerEntity> buscarPorCategoriaYDuracion(
+            @Param("categoria") String categoria,
+            @Param("maxMinutos") int maxMinutos);
 
-    default List<TallerEntity> buscarCandidatosParaGrupo(int participantes, int maxMinutos, Pageable pagina) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
-    }
+    @Query("""
+            SELECT t FROM TallerEntity t
+            WHERE t.minParticipantes <= :participantes
+              AND t.maxParticipantes >= :participantes
+              AND t.duracionMinutos <= :maxMinutos
+            ORDER BY t.precioCentimos ASC, t.id ASC
+            """)
+    List<TallerEntity> buscarCandidatosParaGrupo(
+            @Param("participantes") int participantes,
+            @Param("maxMinutos") int maxMinutos,
+            Pageable pagina);
 
-    // Declara la consulta de modificación con @Modifying.
-    default int eliminarPorId(long id) {
-        throw new UnsupportedOperationException("Pendiente de implementar");
-    }
+    @Modifying
+    @Query("DELETE FROM TallerEntity t WHERE t.id = :id")
+    int eliminarPorId(@Param("id") long id);
 }
